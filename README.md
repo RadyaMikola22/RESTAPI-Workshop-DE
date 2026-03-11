@@ -14,4 +14,4 @@
 - Jika sudah berhasil di running, maka bisa coba diakses ke Swagger UI atau Postman untuk test endpoint urlnya
 - Salam sukses!
 
-`Owner : Mochamad Ananda Radya Mikola`
+`Owner : Ananda Radya Mikola`

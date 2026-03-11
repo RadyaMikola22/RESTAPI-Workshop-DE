@@ -1,13 +1,13 @@
-from fastapi import <ISI Module yang sesuai>, UploadFile, File, Form, Query
-from google.cloud import <ISI Module yang sesuai>
+from fastapi import FastAPI, UploadFile, File, Form, Query
+from google.cloud import storage
 from typing import List, Optional
 
 import os, math
 
 # Inisialisasi FastAPI
-app = FastAPI(
-    title="Workshop RESTAPI DE",
-    description="API untuk upload ke bucket Google Cloud Storage",
+app = <ISI Module yang sesuai>(
+    title="<ISI Nama Judul API nya BEBAS>",
+    description="API untuk akses ke bucket Google Cloud Storage",
     version="1.0.0"
 )
 
@@ -15,7 +15,7 @@ app = FastAPI(
 os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "<ISI Nama File JSON Credential GCS>"
 
 # Init client
-client = storage.Client()
+client = <ISI Module yang sesuai>.Client()
 bucket = client.bucket("<ISI Nama Bucket GCS>")
 
 # Endpoint untuk mengupload file
